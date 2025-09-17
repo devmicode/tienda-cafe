@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:wght@400;500;700;800&display=swap");
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: hsl(0, 0%, 90%);
+  color: hsl(0, 0%, 90%);
+}
+
+.header {
+  background: url(/img/header-cafe2.jpg) center/cover no-repeat;
+  min-height: 99vh;
+  background-color: hsl(0, 0%, 10%); /* color de respaldo */
+}
+
+.header-nav {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  padding: 0.5rem 400px 0.5rem 0;
+}
+
+.header-nav__logo img {
+  height: 3rem;
+  padding-left: 3rem;
+}
+
+.header-nav__items {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.header-nav__link {
+  text-decoration: none;
+  color: hsl(0, 0%, 90%);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.header-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 90vh; /* ocupa casi toda la pantalla */
+  padding-left: 5rem; /* separación del borde izquierdo */
+  max-width: 600px; /* evita que el texto se estire demasiado */
+  color:hsl(0, 0%, 90%);
+}
+
+.header-hero__texto1 {
+  display: block;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.header-hero__texto2 {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-top: 0.5rem;
+}
+
+.header-hero__parrafo {
+  margin-top: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 300;
+  color: hsl(0, 0%, 85%);
+}
+
+.header-hero__boton-contenedor {
+  margin-top: 2rem;
+}
+
+.header-hero__boton {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border: 1px solid hsl(0, 0%, 90%);
+  color: hsl(0, 0%, 90%);
+  text-decoration: none;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: background 0.3s, color 0.3s;
+}
+
+.header-hero__boton:hover {
+  background: hsl(0, 0%, 90%);
+  color: hsl(0, 0%, 10%);
+}
+
+.tienda-cerca {
+  position: relative;
+  background: url(/img/main-tienda.jpg) center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.tienda-cerca::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* oscurece la imagen */
+}
+
+.tienda-cerca__overlay {
+  position: relative;
+  color: #fff;
+  z-index: 1;
+}
+
+.tienda-cerca__overlay h2 {
+  font-size: 2.2rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.tienda-cerca__overlay h2 span {
+  display: block;
+  font-weight: 700;
+  color: #d4a373; /* tono arena */
+}
+
+.tienda-cerca__overlay p {
+  margin-bottom: 2rem;
+  color: #ddd;
+}
+
+.tienda-cerca__boton {
+  display: inline-block;
+  padding: 0.8rem 2.5rem;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tienda-cerca__boton:hover {
+  background: #fff;
+  color: #000;
+}
+
+.footer {
+  background: #000;
+  color: #d4d4d4;
+  padding: 4rem 2rem 2rem;
+}
+
+.footer__contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer__logo img {
+  width: 150px;
+}
+
+.footer__columna h5 {
+  color: #d4a373;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.footer__columna ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer__columna ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer__columna a {
+  color: #d4d4d4;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer__columna a:hover {
+  color: #fff;
+}
+
+.footer__columna form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer__columna input {
+  padding: 0.5rem;
+  border: none;
+  outline: none;
+}
+
+.footer__columna button {
+  background: #d4a373;
+  color: #000;
+  border: none;
+  padding: 0.6rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer__columna button:hover {
+  background: #fff;
+}
+
+.footer__columna.redes img {
+  width: 30px;
+  margin-right: 0.5rem;
+}
+
+.redes{
+  text-align: center;
+}
+
+.footer__copy {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  font-size: 0.75rem;
+  color: #999;
+}
